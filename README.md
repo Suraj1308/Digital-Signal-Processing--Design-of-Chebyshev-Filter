@@ -56,4 +56,5 @@ title('magnitude response chebyshev lpf');
 <img width="1600" height="943" alt="image" src="https://github.com/user-attachments/assets/4071f288-e19a-4b52-baec-d660b838a08a" />
 
 ## RESULT:
+<img width="1280" height="482" alt="image" src="https://github.com/user-attachments/assets/145b481d-ee84-4d17-a2b7-2294a9147782" />
 
