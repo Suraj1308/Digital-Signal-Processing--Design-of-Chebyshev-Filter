@@ -18,7 +18,7 @@ Step 6: Terminate the program.
 
 ## PROGRAM:
 ```
-% Pradhagini A [212224050031]
+
 
 clc;
 clear all;
@@ -56,6 +56,7 @@ title('magnitude response chebyshev lpf');
 <img width="1600" height="943" alt="image" src="https://github.com/user-attachments/assets/4071f288-e19a-4b52-baec-d660b838a08a" />
 
 ## RESULT:
-![image](https://github.com/user-attachments/assets/0278ea2a-6af3-4bfe-aa3b-823f762cc2ba)
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/fc4c2790-6290-4efc-aa03-4870d9447c04" />
+
 
 
