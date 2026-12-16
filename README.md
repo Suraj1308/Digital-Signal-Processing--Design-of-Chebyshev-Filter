@@ -58,4 +58,3 @@ title('magnitude response chebyshev lpf');
 ## RESULT:
 ![image](https://github.com/user-attachments/assets/0278ea2a-6af3-4bfe-aa3b-823f762cc2ba)
 
-
